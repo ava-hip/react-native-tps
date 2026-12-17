@@ -1,0 +1,20 @@
+# Dépendances et caches (chaque projet a aussi son propre .gitignore)
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Builds et clés de signature
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Fichiers locaux
+.env*.local
+.claude/
+.DS_Store
+
+# Rappels du jour 1, hors TP
+projet/
+rappels/
